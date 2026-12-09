@@ -97,3 +97,4 @@ Please respect the original GA-10 author's rights and any applicable third-party
 
 **现实 A-10 参考资料（美国空军）：** https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104490/a-10c-thunderbolt-ii/
 
+BRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
