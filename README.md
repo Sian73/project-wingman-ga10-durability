@@ -4,6 +4,38 @@ A standalone UE4SS Lua add-on for the player-flown GA-10 in Project Wingman. It 
 
 ## English
 
+### Why I Made This
+
+The real A-10 Thunderbolt II was designed with survivability in mind. Its famous titanium "bathtub" protects the pilot, while additional protection and redundant systems help the aircraft survive battle damage and return home.
+
+Thanks to aralanche, I can fly the GA-10 in *Project Wingman*. However, I noticed that the aircraft's distinctive armor protection and damage tolerance weren't really reflected in its gameplay.
+
+So I decided to make a small durability enhancement myself.
+
+The current version adds damage reduction and a limited field-repair system, with a total repair budget of 30 HULL per sortie. It is intended for **Easy, Normal, and Hard difficulties**.
+
+**I do not recommend using this version on Mercenary difficulty.**
+
+I am currently developing a separate GA-10 enhancement specifically for Mercenary difficulty. The planned version will introduce a combat-earned repair reserve and additional FLARE charges awarded for destroying ground targets, allowing the GA-10 to improve its survivability by doing what an attack aircraft does best.
+
+### Credits, Permission, and Reuse
+
+Special thanks to **aralanche**, creator of the original GA-10 aircraft add-on, for creating the aircraft and explicitly granting me permission to publish my modifications on Nexus Mods, including work developed with AI-assisted tools.
+
+This project was developed with the assistance of OpenAI Codex.
+
+I hope this project contributes something useful to the *Project Wingman* modding community, just as aralanche's work inspired me to create something of my own.
+
+Everyone is welcome to freely use, study, modify, improve, and redistribute my original Lua code, including in their own projects, under the [MIT License](LICENSE).
+
+Please respect the original GA-10 author's rights and any applicable third-party asset permissions. My permission to reuse this script does not extend to assets or code that I do not own.
+
+**Original GA-10 by aralanche:** https://www.nexusmods.com/projectwingman/mods/809
+
+**Real-world reference:** https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104490/a-10c-thunderbolt-ii/
+
+### Features
+
 - **Armor** applies a `0.50` multiplier to incoming HULL loss that leaves the aircraft alive. The script returns half of that loss after the game resolves the hit. Base HULL is 100, and hits the game has already resolved as lethal remain lethal.
 - **Field repair** becomes eligible after 12 in-game seconds without damage, then restores up to 1 HULL per second until the aircraft reaches 65 HULL. Another hit restarts the wait. The repair budget is 30 HULL and resets on a new sortie.
 - **Scope** is the local player's GA-10. The download contains a Lua script and this README. Install the original aircraft separately.
@@ -17,6 +49,38 @@ A standalone UE4SS Lua add-on for the player-flown GA-10 in Project Wingman. It 
 Run a single HULL-modifying script for the GA-10. Disable overlapping mods such as Regenerating HULL (UE4SS), health locks, or other scripts that adjust damage on the same aircraft. To disable this add-on, close the game and set `GA10Durability : 0`. To uninstall, also remove the `GA10Durability` folder.
 
 ## 简体中文
+
+### 我为什么制作这个 MOD
+
+现实中的 A-10“雷电 II”攻击机，在设计之初就十分重视战场生存能力。它最具代表性的设计之一，就是保护飞行员的钛合金“浴缸”式装甲。此外，飞机还通过重要系统防护、冗余设计等方式，提高受损后的生存与返航能力。
+
+感谢 aralanche 制作的 GA-10 MOD，让我得以在《Project Wingman》中驾驶这架经典攻击机。不过，我发现，GA-10 在游戏中并没有充分体现现实中 A-10 特有的装甲防护和抗损伤能力。
+
+所以，我决定自己做一个简单的耐久强化脚本。
+
+目前版本增加了减伤和有限的战场维修机制，每次出击拥有总计 30 HULL 的维修额度，主要面向**简单、普通和困难难度**设计。
+
+**我不建议在佣兵难度下使用当前版本。**
+
+目前，我正在开发另一套专门面向佣兵难度的 GA-10 强化 MOD。计划中的新版本将允许玩家通过击毁地面目标积累维修储备，并获得额外的 FLARE 热诱弹使用次数，让攻击机通过完成自己最擅长的对地攻击任务，获得继续留在战场上的生存能力。
+
+### 致谢、授权与二次开发
+
+特别感谢 **aralanche** 制作了原版 GA-10 机体 MOD，并明确授权我在 Nexus Mods 发布修改成果，同时允许我使用 AI 辅助工具进行开发。
+
+本项目使用 OpenAI Codex 辅助开发。
+
+正如 aralanche 的作品启发了我进行自己的创作一样，我也希望自己的工作能够为《Project Wingman》的 MOD 社区带来一些新的玩法和思路。
+
+**欢迎任何人根据 [MIT 许可证](LICENSE) 自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
+
+请尊重原版 GA-10 作者及其他第三方资产权利人的权益。我对自己代码的开放许可，不涉及任何不属于我的代码或资产。
+
+**原版 GA-10 MOD：** https://www.nexusmods.com/projectwingman/mods/809
+
+**现实 A-10 参考资料（美国空军）：** https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104490/a-10c-thunderbolt-ii/
+
+### 功能
 
 这是《Project Wingman》GA-10 的独立 UE4SS Lua 耐久强化。感谢 aralanche 制作原版 GA-10 并许可本项目。 [原版 GA-10 机体 MOD](https://www.nexusmods.com/projectwingman/mods/809?tab=description)
 
