@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT OR WTFPL
+
 local UEHelpers = require("UEHelpers")
 
 local TAG = "[GA10Durability]"

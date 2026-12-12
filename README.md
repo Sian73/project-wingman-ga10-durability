@@ -1,5 +1,7 @@
 # GA-10 Durability v2.0.0
 
+[![License: MIT OR WTFPL](https://img.shields.io/badge/License-MIT%20OR%20WTFPL-blue.svg)](#licensing)
+
 A standalone UE4SS Lua add-on for the player-flown GA-10 in Project Wingman. It adds armor and limited field repairs. Thanks to aralanche for creating the GA-10 aircraft add-on and granting permission for this project. [Original GA-10 aircraft add-on](https://www.nexusmods.com/projectwingman/mods/809?tab=description)
 
 ## English
@@ -33,6 +35,8 @@ The current version adds damage reduction and a limited field-repair system, wit
 
 I am currently developing a separate GA-10 enhancement specifically for Mercenary difficulty. The planned version will introduce a combat-earned repair reserve and additional FLARE charges awarded for destroying ground targets, allowing the GA-10 to improve its survivability by doing what an attack aircraft does best.
 
+<a name="licensing"></a>
+
 ### Credits, Permission, and Reuse
 
 Special thanks to **aralanche**, creator of the original GA-10 aircraft add-on, for creating the aircraft and explicitly granting me permission to publish my modifications on Nexus Mods, including work developed with AI-assisted tools.
@@ -41,7 +45,7 @@ This project was developed with the assistance of OpenAI Codex.
 
 I hope this project contributes something useful to the *Project Wingman* modding community, just as aralanche's work inspired me to create something of my own.
 
-Everyone is welcome to freely use, study, modify, improve, and redistribute my original Lua code, including in their own projects, under the [MIT License](LICENSE).
+You’re welcome to use, study, modify, improve, and redistribute my original Lua code, including in your own projects. You may choose either the [MIT License](LICENSE) or the [Do What The Fuck You Want To Public License, Version 2](LICENSE-WTFPL) (WTFPL v2).
 
 Please respect the original GA-10 author's rights and any applicable third-party asset permissions. My permission to reuse this script does not extend to assets or code that I do not own.
 
@@ -89,7 +93,7 @@ Please respect the original GA-10 author's rights and any applicable third-party
 
 正如 aralanche 的作品启发了我进行自己的创作一样，我也希望自己的工作能够为《Project Wingman》的 MOD 社区带来一些新的玩法和思路。
 
-**欢迎任何人根据 [MIT 许可证](LICENSE) 自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
+**欢迎任何人自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以任选 [MIT 许可证](LICENSE) 或 [WTFPL 第二版](LICENSE-WTFPL)（Do What The Fuck You Want To Public License）。你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
 
 请尊重原版 GA-10 作者及其他第三方资产权利人的权益。我对自己代码的开放许可，不涉及任何不属于我的代码或资产。
 
