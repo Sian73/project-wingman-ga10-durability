@@ -60,7 +60,7 @@ I hope this project contributes something useful to the *Project Wingman* moddin
 
 You’re welcome to use, study, modify, improve, and redistribute my original Lua code, including in your own projects. You may choose either the [MIT License](LICENSE) or the [Do What The Fuck You Want To Public License, Version 2](LICENSE-WTFPL) (WTFPL v2).
 
-The `MIT OR WTFPL` license choice applies only to my original Lua code. Install the aircraft separately. Only All-in-One includes UE4SS. See THIRD_PARTY_NOTICES.md in that archive. Each remains subject to its own terms, and this project grants no rights to third-party code or assets.
+The `MIT OR WTFPL` license choice applies only to my original Lua code. Install the aircraft separately. Only All-in-One includes UE4SS. See THIRD_PARTY_NOTICES.txt in that archive. Each remains subject to its own terms, and this project grants no rights to third-party code or assets.
 
 **Original GA-10 by aralanche:** https://www.nexusmods.com/projectwingman/mods/809
 
@@ -122,7 +122,7 @@ The `MIT OR WTFPL` license choice applies only to my original Lua code. Install 
 
 **欢迎任何人自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以任选 [MIT 许可证](LICENSE) 或 [WTFPL 第二版](LICENSE-WTFPL)（Do What The Fuck You Want To Public License）。你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
 
-`MIT OR WTFPL` 双许可仅适用于我原创的 Lua 代码。机体需单独安装。仅整合包附带 UE4SS，详见包内 THIRD_PARTY_NOTICES.md。第三方内容分别遵循各自的许可条款。本项目不授予第三方代码或资产的使用或再分发权。
+`MIT OR WTFPL` 双许可仅适用于我原创的 Lua 代码。机体需单独安装。仅整合包附带 UE4SS，详见包内 THIRD_PARTY_NOTICES.txt。第三方内容分别遵循各自的许可条款。本项目不授予第三方代码或资产的使用或再分发权。
 
 **原版 GA-10 MOD：** https://www.nexusmods.com/projectwingman/mods/809
 
