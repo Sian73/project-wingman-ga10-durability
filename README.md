@@ -47,7 +47,7 @@ I hope this project contributes something useful to the *Project Wingman* moddin
 
 You’re welcome to use, study, modify, improve, and redistribute my original Lua code, including in your own projects. You may choose either the [MIT License](LICENSE) or the [Do What The Fuck You Want To Public License, Version 2](LICENSE-WTFPL) (WTFPL v2).
 
-Please respect the original GA-10 author's rights and any applicable third-party asset permissions. My permission to reuse this script does not extend to assets or code that I do not own.
+The `MIT OR WTFPL` license choice applies only to my original Lua code. Install aralanche's GA-10 and UE4SS separately. Neither is included in this download. Each remains subject to its own terms, and this project grants no rights to third-party code or assets.
 
 **Original GA-10 by aralanche:** https://www.nexusmods.com/projectwingman/mods/809
 
@@ -95,7 +95,7 @@ Please respect the original GA-10 author's rights and any applicable third-party
 
 **欢迎任何人自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以任选 [MIT 许可证](LICENSE) 或 [WTFPL 第二版](LICENSE-WTFPL)（Do What The Fuck You Want To Public License）。你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
 
-请尊重原版 GA-10 作者及其他第三方资产权利人的权益。我对自己代码的开放许可，不涉及任何不属于我的代码或资产。
+`MIT OR WTFPL` 双许可仅适用于我原创的 Lua 代码。本下载包不含 aralanche 的 GA-10 机体 MOD 或 UE4SS，两者均需单独安装，并分别遵循各自的许可条款。本项目不授予第三方代码或资产的使用或再分发权。
 
 **原版 GA-10 MOD：** https://www.nexusmods.com/projectwingman/mods/809
 
