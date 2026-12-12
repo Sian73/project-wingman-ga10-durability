@@ -16,7 +16,7 @@ A standalone UE4SS Lua add-on for the player-flown GA-10 in Project Wingman. It 
 
 Install [aralanche’s GA-10](https://www.nexusmods.com/projectwingman/mods/809?tab=files) separately for **both** packages. Neither includes aircraft assets. Choose **Standalone** if you already have [UE4SS 4.0.0](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). **All-in-One** includes the Windows player runtime for a clean installation. Both use the same Lua script.
 
-**Do not enable Regenerating HULL at the same time.** Disable other healing, health lock or damage scripts affecting the GA-10. Close the game before making changes. Mods below means `ProjectWingman/Binaries/Win64/ue4ss/Mods/` under the game root.
+**Compatibility:** Preliminary in-game testing by the maintainer has confirmed that [Regenerating HULL](https://github.com/Sian73/project-wingman-regenerating-hull-ue4ss) can run alongside GA-10 Durability when both mods are correctly enabled in UE4SS. However, comprehensive compatibility testing has not been completed. Both mods write to HULL, and their effects may interact. Official game modifiers, including Glass Cannon, have not been tested with this mod. Disable other untested healing, health lock or damage scripts affecting the GA-10. Compatibility reports are welcome via [GitHub Issues](https://github.com/Sian73/project-wingman-ga10-durability/issues). Close the game before making changes. Mods below means `ProjectWingman/Binaries/Win64/ue4ss/Mods/` under the game root.
 
 #### GA10Durability-v2.0.0-Standalone.zip
 
@@ -33,6 +33,13 @@ Install [aralanche’s GA-10](https://www.nexusmods.com/projectwingman/mods/809?
 4. **Uninstall** — Follow Standalone removal. Only if this package installed UE4SS and nothing else uses it, back up Win64/ue4ss and remove that folder and its sibling dwmapi.dll. Remove only documentation you extracted. Keep the aircraft.
 
 **Verify** — Check for `Mods/GA10Durability/Scripts/main.lua` and look for `GA-10 sortie` in `ue4ss/UE4SS.log` after starting a GA-10 sortie. Armor and repair were tested during development on Steam build 16671873, UE 4.27 and UE4SS 4.0.0 (30afe5ff).
+
+To enable both mods, use Standalone for the second mod if UE4SS 4.0.0 is already installed. Add or update the following entries in the existing `ue4ss/Mods/mods.txt`. Preserve all other entries and shared UE4SS settings.
+
+```text
+GA10Durability : 1
+RegeneratingHealthUE4SS : 1
+```
 
 ### Why I Made This
 
@@ -80,7 +87,7 @@ The `MIT OR WTFPL` license choice applies only to my original Lua code. Install 
 
 **两包均需单独安装 [aralanche 的原版 GA-10](https://www.nexusmods.com/projectwingman/mods/809?tab=files)**，均不含机体资产。已有 [UE4SS 4.0.0](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) 请选 **Standalone 独立包**。首次安装可选 **All-in-One 整合包**，内含 Windows 玩家运行库。两包脚本一致，任选其一。
 
-**禁止与 Regenerating HULL 同时启用。** 请停用其他影响 GA-10 的锁血、回血或减伤脚本。操作前关闭游戏。下文 Mods 位于游戏根目录的 `ProjectWingman/Binaries/Win64/ue4ss/Mods/`。
+**兼容性：** 经开发者初步实机测试，在 UE4SS 中正确启用两个 MOD 后，本 MOD 可以与 [Regenerating HULL](https://github.com/Sian73/project-wingman-regenerating-hull-ue4ss) 同时运行，但尚未完成全面兼容性测试。两个 MOD 均会修改 HULL，其效果可能相互影响。尚未验证 Glass Cannon 等游戏官方突变模式与本 MOD 同时启用时的表现。请停用其他未经测试的、影响 GA-10 的锁血、回血或减伤脚本。欢迎通过 [GitHub Issues](https://github.com/Sian73/project-wingman-ga10-durability/issues) 反馈兼容性问题。操作前关闭游戏。下文 Mods 位于游戏根目录的 `ProjectWingman/Binaries/Win64/ue4ss/Mods/`。
 
 #### GA10Durability-v2.0.0-Standalone.zip
 
@@ -97,6 +104,13 @@ The `MIT OR WTFPL` license choice applies only to my original Lua code. Install 
 4. **卸载** — 先按独立包步骤移除脚本。仅当运行库由本包安装且没有其他 MOD 依赖时，备份 Win64 下的 ue4ss 后再移除该文件夹及同级 dwmapi.dll。仅清理本包解压出的文档，保留机体。
 
 **验证** — 确认 `Mods/GA10Durability/Scripts/main.lua` 存在。驾驶 GA-10 出击后，在 `ue4ss/UE4SS.log` 查找 `GA-10 sortie`。装甲和维修逻辑在开发期间已于 Steam 构建 16671873、UE 4.27、UE4SS 4.0.0（30afe5ff）组合下实测。
+
+如需同时启用两个 MOD，在已有 UE4SS 4.0.0 的情况下，第二个 MOD 应使用 Standalone 独立包。在现有 `ue4ss/Mods/mods.txt` 中添加或修改以下启用项，保留其他条目及共享 UE4SS 设置。
+
+```text
+GA10Durability : 1
+RegeneratingHealthUE4SS : 1
+```
 
 ### 我为什么制作这个 MOD
 
