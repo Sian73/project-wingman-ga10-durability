@@ -10,16 +10,29 @@ A standalone UE4SS Lua add-on for the player-flown GA-10 in Project Wingman. It 
 
 - **Armor** applies a `0.50` multiplier to incoming HULL loss that leaves the aircraft alive. The script returns half of that loss after the game resolves the hit. Base HULL is 100, and hits the game has already resolved as lethal remain lethal.
 - **Field repair** becomes eligible after 12 in-game seconds without damage, then restores up to 1 HULL per second until the aircraft reaches 65 HULL. Another hit restarts the wait. The repair budget is 30 HULL and resets on a new sortie.
-- **Scope** is the local player's GA-10. The download contains a Lua script and this README. Install the original aircraft separately.
+- **Scope** is the local player's GA-10. Install the original aircraft separately.
 
-### Requirements and installation
+### Choose one package
 
-1. Install UE4SS 4.0.0 and aralanche's GA-10 using their respective instructions. The armor and repair logic was exercised in-game during development on Steam build `16671873`, Unreal Engine `4.27`, and UE4SS `4.0.0` (`30afe5ff`). [UE4SS download](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) · [GA-10 download](https://www.nexusmods.com/projectwingman/mods/809?tab=files)
-2. Close the game. If updating an older `GA10Durability`, move the existing folder outside `Mods` as a backup. Extract the archive's `GA10Durability` folder into `ProjectWingman/Binaries/Win64/ue4ss/Mods/`. The resulting script path is `Mods/GA10Durability/Scripts/main.lua` relative to `ue4ss`.
-3. Open `Mods/mods.txt`. Add `GA10Durability : 1`, or set the existing entry to `1`. Start a sortie in the GA-10 and look for `GA-10 sortie` in `ue4ss/UE4SS.log` to confirm activation.
+Install [aralanche’s GA-10](https://www.nexusmods.com/projectwingman/mods/809?tab=files) separately for **both** packages. Neither includes aircraft assets. Choose **Standalone** if you already have [UE4SS 4.0.0](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). **All-in-One** includes the Windows player runtime for a clean installation. Both use the same Lua script.
 
-Run a single HULL-modifying script for the GA-10. Disable overlapping mods such as Regenerating HULL (UE4SS), health locks, or other scripts that adjust damage on the same aircraft. To disable this add-on, close the game and set `GA10Durability : 0`. To uninstall, also remove the `GA10Durability` folder.
+**Do not enable Regenerating HULL at the same time.** Disable other healing, health lock or damage scripts affecting the GA-10. Close the game before making changes. Mods below means `ProjectWingman/Binaries/Win64/ue4ss/Mods/` under the game root.
 
+#### GA10Durability-v2.0.0-Standalone.zip
+
+1. **Install** — Install UE4SS 4.0.0 first. Extract GA10Durability into Mods. Add or update a single line in `Mods/mods.txt` to read `GA10Durability : 1`.
+2. **Upgrade** — Back up mods.txt, move the old GA10Durability folder outside Mods and repeat installation. Keep other entries.
+3. **Disable** — Set `GA10Durability : 0` in mods.txt.
+4. **Uninstall** — Remove that entry and the GA10Durability folder. Keep UE4SS and the aircraft.
+
+#### GA10Durability-v2.0.0-All-in-One.zip
+
+1. **Install** — If Win64 contains dwmapi.dll or ue4ss, stop and check your loader. Never overwrite it. On a clean setup extract the archive into the game root (normally `Steam/steamapps/common/Project Wingman/`), merging ProjectWingman. GA10Durability is enabled by default.
+2. **Upgrade** — Use the Standalone upgrade steps to preserve shared settings.
+3. **Disable** — Set `GA10Durability : 0` in Mods/mods.txt.
+4. **Uninstall** — Follow Standalone removal. Only if this package installed UE4SS and nothing else uses it, back up Win64/ue4ss and remove that folder and its sibling dwmapi.dll. Remove only documentation you extracted. Keep the aircraft.
+
+**Verify** — Check for `Mods/GA10Durability/Scripts/main.lua` and look for `GA-10 sortie` in `ue4ss/UE4SS.log` after starting a GA-10 sortie. Armor and repair were tested during development on Steam build 16671873, UE 4.27 and UE4SS 4.0.0 (30afe5ff).
 
 ### Why I Made This
 
@@ -47,7 +60,7 @@ I hope this project contributes something useful to the *Project Wingman* moddin
 
 You’re welcome to use, study, modify, improve, and redistribute my original Lua code, including in your own projects. You may choose either the [MIT License](LICENSE) or the [Do What The Fuck You Want To Public License, Version 2](LICENSE-WTFPL) (WTFPL v2).
 
-The `MIT OR WTFPL` license choice applies only to my original Lua code. Install aralanche's GA-10 and UE4SS separately. Neither is included in this download. Each remains subject to its own terms, and this project grants no rights to third-party code or assets.
+The `MIT OR WTFPL` license choice applies only to my original Lua code. Install the aircraft separately. Only All-in-One includes UE4SS. See THIRD_PARTY_NOTICES.md in that archive. Each remains subject to its own terms, and this project grants no rights to third-party code or assets.
 
 **Original GA-10 by aralanche:** https://www.nexusmods.com/projectwingman/mods/809
 
@@ -61,15 +74,29 @@ The `MIT OR WTFPL` license choice applies only to my original Lua code. Install 
 
 - **装甲**。游戏结算一次攻击后，若 GA-10 仍然存活，脚本会返还这次损失的一半，相当于 `0.50` 伤害倍率。基础 HULL 为 100，原版判定为致死的攻击仍然致死。
 - **战场维修**。连续 12 秒游戏内时间未受伤后才可维修，每秒最多恢复 1 HULL，最高修到 65 HULL。再次受伤会重新计时。每次出击的维修总额度为 30 HULL，新出击恢复额度。
-- **生效范围**。仅作用于本机玩家驾驶的 GA-10。压缩包内是 Lua 脚本和本说明，原版机体需单独安装。
+- **生效范围**。仅作用于本机玩家驾驶的 GA-10。原版机体需单独安装。
 
-### 依赖与安装
+### 版本选择
 
-1. 按各自说明安装 UE4SS 4.0.0 与 aralanche 的 GA-10。装甲和维修逻辑在开发期间已于 Steam 构建 `16671873`、Unreal Engine `4.27` 和 UE4SS `4.0.0`（`30afe5ff`）组合下进行实机测试。 [UE4SS 下载](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) · [GA-10 下载](https://www.nexusmods.com/projectwingman/mods/809?tab=files)
-2. 关闭游戏。若已安装旧版 `GA10Durability`，先把旧目录移到 `Mods` 之外备份。将压缩包中的 `GA10Durability` 文件夹解压到 `ProjectWingman/Binaries/Win64/ue4ss/Mods/`，使脚本位于 `ue4ss` 下的 `Mods/GA10Durability/Scripts/main.lua`。
-3. 打开 `Mods/mods.txt`，新增 `GA10Durability : 1`，或将已有条目改为 `1`。选择 GA-10 开始出击，在 `ue4ss/UE4SS.log` 中查找 `GA-10 sortie` 即可确认生效。
+**两包均需单独安装 [aralanche 的原版 GA-10](https://www.nexusmods.com/projectwingman/mods/809?tab=files)**，均不含机体资产。已有 [UE4SS 4.0.0](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) 请选 **Standalone 独立包**。首次安装可选 **All-in-One 整合包**，内含 Windows 玩家运行库。两包脚本一致，任选其一。
 
-为 GA-10 保留一套修改 HULL 的脚本。使用本版时请关闭同样作用于 GA-10 的回血、锁血或减伤脚本，例如 Regenerating HULL (UE4SS)。停用时先关闭游戏，将条目改为 `GA10Durability : 0`。卸载时再移除 `GA10Durability` 文件夹。
+**禁止与 Regenerating HULL 同时启用。** 请停用其他影响 GA-10 的锁血、回血或减伤脚本。操作前关闭游戏。下文 Mods 位于游戏根目录的 `ProjectWingman/Binaries/Win64/ue4ss/Mods/`。
+
+#### GA10Durability-v2.0.0-Standalone.zip
+
+1. **安装** — 先安装 UE4SS 4.0.0。将 GA10Durability 文件夹解压到 Mods，在 `Mods/mods.txt` 中新增或修改一行 `GA10Durability : 1`，避免重复。
+2. **升级** — 备份 mods.txt，把旧 GA10Durability 文件夹移到 Mods 外，再按安装步骤放入新版本。保留其他条目。
+3. **停用** — 在 mods.txt 中改为 `GA10Durability : 0`。
+4. **卸载** — 删除对应条目和 GA10Durability 文件夹。保留 UE4SS 与机体。
+
+#### GA10Durability-v2.0.0-All-in-One.zip
+
+1. **安装** — 若 Win64 中已有 dwmapi.dll 或 ue4ss 文件夹，请先确认加载器来源，切勿覆盖。全新安装时将整包解压到游戏根目录（通常为 `Steam/steamapps/common/Project Wingman/`），合并 ProjectWingman 文件夹。脚本默认启用。
+2. **升级** — 按独立包升级步骤更新脚本，保留共享设置。
+3. **停用** — 在 Mods/mods.txt 中改为 `GA10Durability : 0`。
+4. **卸载** — 先按独立包步骤移除脚本。仅当运行库由本包安装且没有其他 MOD 依赖时，备份 Win64 下的 ue4ss 后再移除该文件夹及同级 dwmapi.dll。仅清理本包解压出的文档，保留机体。
+
+**验证** — 确认 `Mods/GA10Durability/Scripts/main.lua` 存在。驾驶 GA-10 出击后，在 `ue4ss/UE4SS.log` 查找 `GA-10 sortie`。装甲和维修逻辑在开发期间已于 Steam 构建 16671873、UE 4.27、UE4SS 4.0.0（30afe5ff）组合下实测。
 
 ### 我为什么制作这个 MOD
 
@@ -95,7 +122,7 @@ The `MIT OR WTFPL` license choice applies only to my original Lua code. Install 
 
 **欢迎任何人自由使用、研究、修改、改进及再发布本项目中由我原创的 Lua 代码。** 你可以任选 [MIT 许可证](LICENSE) 或 [WTFPL 第二版](LICENSE-WTFPL)（Do What The Fuck You Want To Public License）。你可以将它用于自己的项目，也可以继续开发我没有完成的功能。
 
-`MIT OR WTFPL` 双许可仅适用于我原创的 Lua 代码。本下载包不含 aralanche 的 GA-10 机体 MOD 或 UE4SS，两者均需单独安装，并分别遵循各自的许可条款。本项目不授予第三方代码或资产的使用或再分发权。
+`MIT OR WTFPL` 双许可仅适用于我原创的 Lua 代码。机体需单独安装。仅整合包附带 UE4SS，详见包内 THIRD_PARTY_NOTICES.md。第三方内容分别遵循各自的许可条款。本项目不授予第三方代码或资产的使用或再分发权。
 
 **原版 GA-10 MOD：** https://www.nexusmods.com/projectwingman/mods/809
 
